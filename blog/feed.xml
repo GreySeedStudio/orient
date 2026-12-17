@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Orient Fashions Newsroom</title>
+  <link>https://orientfashions.com/blog/</link>
+  <atom:link href="https://orientfashions.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Guides, news and updates from Orient Fashions on apparel manufacturing, certifications and sustainability.</description>
+  <language>en</language>
+  <item>
+    <title>How Artificial Intelligence Is Transforming Apparel Manufacturing </title>
+    <link>https://orientfashions.com/blog/how-artificial-intelligence-is-transforming-apparel-manufacturing</link>
+    <guid>https://orientfashions.com/blog/how-artificial-intelligence-is-transforming-apparel-manufacturing</guid>
+    <pubDate>Thu, 17 Dec 2026 03:30:00 GMT</pubDate>
+    <description>Explore how artificial intelligence is transforming apparel manufacturing, from product development and quality assurance to production efficiency and waste.</description>
+  </item>
+</channel>
+</rss>
