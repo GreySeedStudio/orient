@@ -23,4 +23,4 @@ User-agent: Meta-ExternalAgent
 Allow: /
 
 Sitemap: https://orientfashions.com/sitemap.xml
-Sitemap: https://orientfashions.com/blog/sitemap.xml
+Sitemap: https://orientfashions.com/newsroom/sitemap.xml
