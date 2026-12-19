@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <base href="/">
+<script>/* The Newsroom moved from /blog/ to /newsroom/: send old links to the same page there */
+(function () { var m = location.pathname.match(/^\/blog(\/.*)?$/); if (m) location.replace('/newsroom' + (m[1] || '/').replace(/\.html$/, '') + location.search + location.hash); })();</script>
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found | Orient Fashions</title>
