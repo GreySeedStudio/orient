@@ -21,6 +21,6 @@
 - [Our People](https://orientfashions.com/our-people): leadership, workforce and training
 - [Capabilities](https://orientfashions.com/capabilities): services, categories, scale and terms
 - [Sustainability](https://orientfashions.com/sustainability): certifications, energy, water and targets
-- [Newsroom](https://orientfashions.com/blog/): articles and news on apparel manufacturing, quality and sustainability
+- [Newsroom](https://orientfashions.com/newsroom/): articles and news on apparel manufacturing, quality and sustainability
 - [Contact](https://orientfashions.com/contact): enquiries, facilities and addresses
 - [CSR Policy (PDF)](https://orientfashions.com/assets/docs/csr-policy.pdf): corporate social responsibility policy
